@@ -1,0 +1,10 @@
+---
+- name: check the pingstatus of the server
+  hosts: localhost
+  tasks:
+    - name: check status
+      ping:
+      register: ping_status
+    - name: print the result
+      debug:
+        msg: "{{ ping_status }}"
